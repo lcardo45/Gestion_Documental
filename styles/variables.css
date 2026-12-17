@@ -1,0 +1,72 @@
+/* ============================================================
+   VARIABLES DE ESTILO GLOBAL
+   Cambia estos valores para ajustar toda la estética del sitio
+   sin tocar ningún componente. Bootstrap respeta estas variables
+   porque las sobreescribimos en :root.
+   ============================================================ */
+
+:root {
+  /* Colores principales de marca — cámbialos por los de tu empresa */
+  --color-primario: #0d6efd;      /* botones principales, links */
+  --color-primario-oscuro: #0a58ca;
+  --color-secundario: #6c757d;
+  --color-exito: #198754;         /* aprobado, vigente */
+  --color-advertencia: #ffc107;   /* por vencer */
+  --color-peligro: #dc3545;       /* vencido, rechazado */
+
+  /* Fondo y superficies */
+  --color-fondo: #f5f7fa;
+  --color-superficie: #ffffff;
+  --color-texto: #212529;
+  --color-texto-secundario: #6c757d;
+
+  /* Tipografía */
+  --fuente-principal: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --tamano-base: 16px;
+
+  /* Bordes y espaciados */
+  --radio-borde: 10px;
+  --sombra-tarjeta: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Sobreescribimos variables de Bootstrap para que todo el sistema
+   de componentes (btn-primary, badges, etc.) use nuestra paleta */
+:root {
+  --bs-primary: var(--color-primario);
+  --bs-success: var(--color-exito);
+  --bs-warning: var(--color-advertencia);
+  --bs-danger: var(--color-peligro);
+  --bs-body-bg: var(--color-fondo);
+  --bs-body-color: var(--color-texto);
+  --bs-body-font-family: var(--fuente-principal);
+}
+
+body {
+  background-color: var(--color-fondo);
+}
+
+.card {
+  border: none;
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra-tarjeta);
+}
+
+/* Tarjetas pequeñas del dashboard gerencial (Módulo 1) */
+.tarjeta-resumen {
+  border-radius: var(--radio-borde);
+  padding: 1.25rem;
+  background: var(--color-superficie);
+  box-shadow: var(--sombra-tarjeta);
+}
+
+.tarjeta-resumen .valor {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.tarjeta-resumen .etiqueta {
+  color: var(--color-texto-secundario);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
